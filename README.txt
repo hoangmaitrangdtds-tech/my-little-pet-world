@@ -1,19 +1,23 @@
-MY LITTLE PET WORLD 🐾
+MY LITTLE PET WORLD 🐾 — BẢN NÂNG CẤP
 
-CÁCH CHẠY NHANH
-1. Giải nén my_little_pet_world.zip.
-2. Mở index.html bằng trình duyệt để chơi thử.
-3. Tiến trình được lưu bằng localStorage trên chính trình duyệt/thiết bị.
+TÍNH NĂNG MỚI
+- Tủ phụ kiện: mũ vàng, vương miện, kính tròn, hoa cài đầu, nơ hồng, mũ nồi.
+- Mỗi thú cưng có tủ đồ riêng; mua bằng coins, thay đổi hoặc tháo phụ kiện bất cứ lúc nào.
+- Biểu cảm thay đổi theo trạng thái vui, buồn, đói, mệt.
+- Khi bé được chăm sóc và vui lên, bé nhảy tưng tưng, có hiệu ứng lấp lánh và giai điệu vui.
+- Trò chơi Bắt sao may mắn: chạm 5 ngôi sao để nhận 12 coins.
+- Nhạc nền vui tươi và hiệu ứng âm thanh bật/tắt riêng.
 
-CÀI NHƯ ỨNG DỤNG TRÊN ANDROID (khuyên dùng)
-1. Tải file ZIP lên GitHub hoặc mở một dự án mới trên dịch vụ host tĩnh như Netlify.
-2. Đảm bảo index.html, manifest.json và sw.js nằm cùng thư mục gốc.
-3. Mở đường link website bằng Chrome trên Android.
-4. Chọn menu ⋮ > "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính" (tên có thể khác tùy máy).
-5. Mở biểu tượng My Little Pet World ngoài màn hình chính.
+CẬP NHẬT WEBSITE GITHUB PAGES ĐANG CÓ
+1. Giải nén file ZIP này trên điện thoại.
+2. Mở repository my-little-pet-world trên GitHub.
+3. Chọn Add file > Upload files.
+4. Tải lên index.html và sw.js từ thư mục vừa giải nén. Nếu GitHub hỏi ghi đè, xác nhận thay thế.
+5. Nhấn Commit changes.
+6. Đợi GitHub Pages triển khai xong, sau đó tải lại website. Nếu vẫn thấy bản cũ, đóng tab và mở lại hoặc xóa cache trang trong trình duyệt.
 
-LƯU Ý
-- Nhạc nền và hiệu ứng âm thanh được tạo bằng Web Audio API ngay trong trình duyệt; không cần tải file nhạc.
-- Trên điện thoại, âm thanh chỉ bắt đầu sau khi bạn chạm nút Nhạc hoặc thao tác trong game.
-- Dữ liệu lưu cục bộ trên thiết bị/trình duyệt hiện tại; xóa dữ liệu trình duyệt có thể làm mất tiến trình. Không tự đồng bộ qua thiết bị khác.
-- Đây là bản game chạy độc lập, không cần tài khoản hay máy chủ.
+DỮ LIỆU
+- Dữ liệu game lưu trên trình duyệt bằng localStorage.
+- Bản nâng cấp giữ nguyên khóa lưu mlpw-save để cố gắng giữ tiến trình cũ.
+- Nên giữ nguyên cùng trình duyệt/thiết bị; xóa dữ liệu trang web có thể làm mất tiến trình.
+- Âm thanh được tạo trực tiếp trong trình duyệt, không cần file nhạc bên ngoài.
