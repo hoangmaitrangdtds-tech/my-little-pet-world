@@ -1,0 +1,8 @@
+{
+  "name": "My Little Pet World",
+  "short_name": "Pet World",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8e6",
+  "theme_color": "#fff3c9"
+}
